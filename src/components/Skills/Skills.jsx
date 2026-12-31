@@ -9,7 +9,7 @@ import {
   FaDatabase
 } from "react-icons/fa";
 
-import { SiHibernate, SiSpring } from "react-icons/si";
+import { SiBootstrap, SiHibernate, SiPostman, SiSpring, SiVercel } from "react-icons/si";
 
 function Skills() {
 
@@ -18,11 +18,14 @@ function Skills() {
     { name: "CSS", icon: <FaCss3Alt /> },
     { name: "JavaScript", icon: <FaJs /> },
     { name: "ReactJS", icon: <FaReact /> },
+    { name: "Bootstrap", icon: <SiBootstrap /> },
     { name: "Java", icon: <FaJava /> },
     { name: "Hibernate", icon: <SiHibernate /> },
     { name: "Springboot", icon: <SiSpring /> },
     { name: "MySQL", icon: <FaDatabase /> },
-    { name: "GitHub", icon: <FaGithub /> }
+    { name: "GitHub", icon: <FaGithub /> },
+    { name: "Postman", icon: <SiPostman /> },
+    { name: "Vercel", icon: <SiVercel /> }
   ];
 
   return (

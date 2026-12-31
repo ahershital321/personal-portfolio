@@ -23,6 +23,10 @@ function Navbar() {
         </li>
 
         <li>
+          <a href="#experience">Experience</a>
+        </li>
+
+        <li>
           <Link to="education" smooth={true} duration={500}>
             Education
           </Link>
@@ -32,6 +36,10 @@ function Navbar() {
           <Link to="projects" smooth={true} duration={500}>
             Projects
           </Link>
+        </li>
+
+        <li>
+          <a href="#certificates">Certificates</a>
         </li>
 
         <li>

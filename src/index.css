@@ -23,3 +23,13 @@ section{
   min-height:100vh;
   padding:100px 10%;
 }
+
+@media (any-pointer: fine) {
+  html, body, .skills-grid .skill-card {
+    cursor: url("./assets/cursor-ring.svg") 16 16, crosshair;
+  }
+
+  a, button:enabled, .navbar .nav-links li {
+    cursor: url("./assets/cursor-active.svg") 16 16, pointer;
+  }
+}
